@@ -1,0 +1,295 @@
+/* 
+Google Fonts:
+    Header - font-family: "Joti One", serif;
+    All other - font-family: "Josefin Sans", sans-serif; (weight: 100-700)
+Color Palette
+    Gray - #D9D9D9, Gray Lighter - #f1f1f1 
+    Blue - #98D1F2, Blue Darker - #89bcda
+    Light Brown - #EECD90 
+*/
+
+/* Partial ChatGPT use for fixing small errors and help with hover styles */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Joti+One&family=Josefin+Sans:ital,wght@0,100..700;1,100..700');
+
+
+* {
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+/* NAV */
+nav {
+    background-color: #f1f1f1;
+    padding-top: 40px;
+    padding-bottom: 10px;
+}
+
+nav li a {
+    margin-right: 40px;
+    margin-left: 15px;
+    padding: 15px;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    text-decoration: none;
+    color: #1f1f1f;
+    transition: color 0.5s ease-in-out, background-color 0.5s ease-in-out;
+    border-radius: 5px;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: end;
+    padding-right: 15px;
+}
+
+nav li a:hover {
+    color: #D9D9D9;
+    background-color: #1f1f1f;
+    border-radius: 5px;
+}
+
+/* HEADER */
+header {
+    background-color: #1f1f1f;
+    height: 380px;
+    position: relative;
+    overflow-y: hidden;
+    overflow-x: visible;
+}
+
+header h1 {
+    font-family: "Joti One", serif;
+    font-size: 58px;
+    text-align: center;
+    width: 570px;
+    padding: 25px 15px 10px 10px;
+    transition: transform 0.4s ease-in-out, text-shadow 0.5s ease-in-out;
+}
+
+h1 a {
+    color: #D9D9D9;
+    text-decoration: none;
+}
+
+header h1:hover {
+    transform: scale(1.1);
+    text-shadow: 0 0 15px rgba(152, 209, 242, 0.7);
+}
+
+header p {
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: #D9D9D9;
+    line-height: 40px;
+    letter-spacing: 2px;
+    width: 570px;
+    padding: 5px 25px 25px 45px;
+}
+
+header video {
+    position: absolute;
+    object-fit: cover;
+    width: 70%;
+    top: -140px;
+    transform: translateX(570px);
+}
+/* Fixes aspect ratio of video 
+to be contained to the header */
+@media (min-aspect-ratio: 16/9) {
+    header video {
+        width: 70%;
+        height: auto;
+    }
+}
+
+@media (max-aspect-ratio: 16/9) {
+    header video {
+        width: 70%;
+        height: 150%;
+    }
+}
+
+/* BODY */
+body {
+    background-color: #D9D9D9;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 35px 50px 35px 50px;
+    font-family: "Josefin Sans", sans-serif;    
+}
+
+main section {
+    flex: 1 1 33%;
+    padding: 50px 25px 30px 25px;
+}
+
+section h2, section p {
+    margin: 20px 20px 0 20px;
+}
+
+section h2 {
+    font-size: 35px;
+    padding-top: 20px;
+}
+
+section p {
+    font-size: 24px;
+    line-height: 42px;
+    letter-spacing: 0.6px;
+    font-weight: 600;
+}
+
+section video {
+    width: 540px;
+    height: 320px;
+    object-fit: fill;
+    background-color: #686868;
+    display: block;
+    margin: auto;
+    box-shadow: 6px 4px 20px rgba(31, 31, 31, 0.7);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.5s ease-in-out;
+}
+
+section video:hover {
+    transform: scale(1.1);
+}
+
+section video::-webkit-media-controls {
+    opacity: 0;
+    transition: opacity 0.6s ease-in-out;
+}
+
+section video:hover::-webkit-media-controls {
+    opacity: 1;
+}
+
+/* FOOTER */
+footer {
+    background-color: #f1f1f1;
+    padding: 45px;
+    padding-left: 70px;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+#button-link {
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    word-spacing: 2.5px;
+    background-color: #98D1F2;
+    border: rgba(104, 104, 104, 0.85) solid 2.8px;
+    border-radius: 8px;
+    color: #4e4e4e;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 65px;
+    width: 200px;
+    box-shadow: 5px 3px 15px rgba(31, 31, 31, 0.4);
+    transition: transform 0.5s ease-in-out, background-color 0.5s ease-in-out, font-size 0.3s ease-in-out, font-weight 0.3s ease-in-out;
+}
+
+#button-link:hover {
+    border: rgba(104, 104, 104, 0.85) solid 3px;transform: scale(1.1);
+    background-color: #EECD90;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+
+
+
+
+/*** Styling for Electric Guitars Product Gallery ***/
+
+#electric section {
+    flex: 1 1 25%;
+    overflow: hidden;
+    padding: 0 20px 20px 20px;
+}
+
+#electric figure {
+    margin: 0 auto;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 315px;
+    height: 630px;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 6px 4px 20px rgba(31, 31, 31, 0.4);
+    transition: border-radius 0.5s ease-in-out;
+}
+
+#electric figure:hover {
+    border-radius: 20px;
+}
+
+#electric img {
+    height: 100%;
+    width: auto;
+    display: block;
+    transition: transform 0.5s ease-in-out;
+}
+
+#electric img:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+#electric figcaption {
+    width: 315px;
+    padding: 20px;
+    font-weight: 400;
+    background-color: rgba(31, 31, 31, 0.63);
+    color: #f1f1f1;
+    border-radius: 8px;
+    position: absolute;
+    bottom: 0;
+    opacity: 0;
+    transform: translateY(100%);
+    transition: transform 0.8s, opacity 1s;
+}
+
+#electric figure:hover figcaption {
+    transform: translateY(0);
+    opacity: 0.95;
+}
+
+#electric span {
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: block;
+    padding-bottom: 20px;
+    padding-top: 10px;
+}
+
+#electric figcaption p {
+    margin: 0;
+    padding: 15px 0 15px 0;
+    line-height: normal;
+    letter-spacing: 1px;
+    font-weight: 400;
+    font-size: 28px;
+}
